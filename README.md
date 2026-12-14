@@ -1,26 +1,24 @@
-# Hi, I'm Tushar Kain
+# Tushar Kain
 
-Software Engineering Intern | Full-Stack Web Developer
+**Software Engineering Intern | Full-Stack Web Developer** · Delhi NCR / Remote
 B.Tech CSE, Maharishi University of Information Technology, Noida (2024-2028)
 
 I build web apps end to end, from database and APIs to the UI people actually use.
 
-## What I'm working on
+| Currently | Stack | Contact |
+|---|---|---|
+| Building Zephyra Fragrance, a full e-commerce store | Python, JavaScript, Java, C, PHP, SQL | [LinkedIn](https://www.linkedin.com/in/tushar-kain) |
+| Website Manager, Atorium Foundation | React, Node.js, Express | kaintushar2005@gmail.com |
+| Open to internships and fresher roles | MongoDB, MySQL, Git | Delhi NCR / Remote |
 
-- **Zephyra Fragrance** - a full e-commerce store for a fragrance brand. Express and MongoDB backend, React frontend, OTP and Google sign-in, admin panel, order tracking, Stripe checkout.
-- **Atorium Foundation** - Website Manager for [atoriumfoundation.com](https://atoriumfoundation.com), a live PHP site I maintain and secure.
-- **[Knitwear Order Tracker](https://github.com/Tushark06/Knitwear-order-tracker)** - order tracking board for a knitwear business, built with React and Express.
-- **[UK Wind Forecast](https://github.com/Tushark06/qkxmvr)** - wind power forecasting app with real MAE/RMSE evaluation. [Live app](https://uk-wind-forecast-tushars-projects-5ad452d1.vercel.app)
-- **[F1 Telemetry Starter](https://github.com/Tushark06/f1-telemetry-starter)** - FastF1 lap comparison, because Formula 1 software is where I want to end up.
+## Top projects
 
-## Stack
+| Project | What it does | Stack |
+|---|---|---|
+| Zephyra Fragrance | E-commerce store for a fragrance brand: OTP and Google sign-in, admin panel, order tracking, Stripe checkout | React, Express, MongoDB |
+| [Atorium Foundation](https://atoriumfoundation.com) | Live foundation website I maintain and secure as Website Manager | PHP, MySQL |
+| [Knitwear Order Tracker](https://github.com/Tushark06/Knitwear-order-tracker) | Order tracking board for a knitwear business | React, Express |
+| [UK Wind Forecast](https://github.com/Tushark06/qkxmvr) | Wind power forecasting with real MAE/RMSE evaluation ([live app](https://uk-wind-forecast-tushars-projects-5ad452d1.vercel.app)) | JavaScript, Python |
+| [F1 Telemetry Starter](https://github.com/Tushark06/f1-telemetry-starter) | FastF1 fastest-lap comparison, Verstappen vs Norris | Python |
 
-Python, JavaScript, Java, C, PHP, SQL
-React, Node.js, Express, MongoDB, MySQL, Git
-
-## Reach me
-
-- LinkedIn: https://www.linkedin.com/in/tushar-kain
-- Email: kaintushar2005@gmail.com
-
-Open to software internships and fresher roles, remote or Delhi NCR.
+Formula 1 software is where I want to end up. Until then, I ship web products people can actually use.
