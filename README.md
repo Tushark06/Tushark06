@@ -22,23 +22,10 @@
 
 - 🎓 **B.Tech CSE**, Maharishi University of Information Technology (MUIT), Noida — **2024–2028**
 - 📍 **Delhi NCR / Remote**
-- 🛍️ Building **Zephyra Fragrance**, a full e-commerce store end to end — database and APIs to the UI people actually use
+- 🛍️ Building **[Zephyra Fragrance](https://zephyrafragrances.com)**, a live e-commerce store end to end — database and APIs to the UI people actually use
 - 🌐 **Website Manager** at **Atorium Foundation**, maintaining and securing its live website
 - 💼 **Open to internships and fresher roles** in software / full-stack development
 - 🏎️ The dream: **Formula 1 software engineering**. Until then, I ship web products people can actually use.
-
----
-
-<div align="center">
-
-## 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=Tushark06&show_icons=true&theme=tokyonight&hide_border=true" alt="Tushar's GitHub stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tushark06&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Tushark06&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
-
-</div>
 
 ---
 
@@ -46,7 +33,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Zephyra Fragrance** | E-commerce store for a fragrance brand: OTP and Google sign-in, admin panel, order tracking, Stripe checkout | React, Express, MongoDB |
+| **[Zephyra Fragrance](https://zephyrafragrances.com)** | Live e-commerce store for a fragrance brand: OTP and Google sign-in, admin panel, order tracking, Stripe live checkout | React, Express, MongoDB |
 | **[Atorium Foundation](https://atoriumfoundation.com)** | Live foundation website I maintain and secure as Website Manager | PHP, MySQL |
 | **[Knitwear Order Tracker](https://github.com/Tushark06/Knitwear-order-tracker)** | Order tracking board for a knitwear business | React, Express |
 | **[UK Wind Forecast](https://uk-wind-forecast-tushars-projects-5ad452d1.vercel.app)** | Wind power forecasting with real MAE/RMSE evaluation — [live app](https://uk-wind-forecast-tushars-projects-5ad452d1.vercel.app) | JavaScript, Python |
